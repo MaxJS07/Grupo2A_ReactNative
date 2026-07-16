@@ -35,6 +35,7 @@ const InfoScreen = ({navigation}) => {
         <Button title="Ir a screen 2" onPress={() => navigation.navigate("Screen 2")} />
 
       <Button title="Ir a calculadora" onPress={() => navigation.navigate("Calculadora")} />
+        <Button title="Ver componentes" onPress={() => navigation.navigate("Componentes nativos")} />
     </>
   );
 };

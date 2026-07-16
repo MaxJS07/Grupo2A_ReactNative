@@ -6,6 +6,7 @@ import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import Screen2 from './src/screens/Screen2';
 import Calculator from './src/screens/Calculator';
+import Components from './src/screens/Components';
 
 const Stack = createNativeStackNavigator();
 
@@ -16,6 +17,7 @@ export default function App() {
         <Stack.Screen name="Info Screen" component={InfoScreen} />
         <Stack.Screen name="Screen 2" component={Screen2} />
         <Stack.Screen name="Calculadora" component={Calculator} />
+        <Stack.Screen name="Componentes nativos" component={Components} />
       </Stack.Navigator>
     </NavigationContainer>
   );
